@@ -1,16 +1,9 @@
 import React from 'react';
 
-
 const ContactForm = () => {
-
-  
-
-
-   
-    
   return (
-    <div className="my-6 mx-auto max-w-xl bg-white font-[sans-serif] "  >
-<h1 className="text-3xl text-gray-500 font-extrabold text-center hover:text-gray-700">Contact</h1>
+    <div className="my-6 mx-auto max-w-xl bg-gray-300 font-[sans-serif] p-8 rounded-md">
+      <h1 className="text-3xl text-gray-500 font-extrabold text-center hover:text-gray-700">Contact</h1>
       <form className="mt-8 space-y-4">
         <input
           type="text"

@@ -12,17 +12,18 @@ import Navbar from '@/components/Navbar';
 import HeroSectionService from '@/components/HeroSectionService';
 import FormBackgroundsection from '@/components/formbackgroundsection';
 
-
+<Navbar/>
 
  export default function Contact() {
    return (
     
+    
      <main className="flex min-h-screen flex-col  overflow-x-hidden">
-       <Navbar />
+     
           <FormBackgroundsection/>  
       {/* <ContactForm/> */}
-                 <Footer/>         
-      
+                       
+                 
 
 
      </main>

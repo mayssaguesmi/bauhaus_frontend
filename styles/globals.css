@@ -1,68 +1,150 @@
+/* globals.css */
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
-/* styles.css */
+/* Import de la police Google Fonts */
 @import url('https://fonts.googleapis.com/css2?family=Titillium+Web:wght@400&display=swap');
 
+/* Body et police par défaut */
 body {
   font-family: 'Titillium Web', sans-serif;
 }
 
-/* section background  */
-.sectionBg{
+/* Background section */
+.sectionBg {
   background-image: url('/backgrounds3.png') !important;
   background-size: cover !important;
 }
-/* .container {
-    border-top: 1px solid #d8d8d8;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    color: #d8d8d8;
-    padding-bottom: 1.5rem;
-  }
-  .text {
-    margin-top: 2rem;
-  }
-  
-  .repo {
-    text-decoration: underline;
-    cursor: pointer;
-    margin-top: 1rem;
-  }
-  
-  .stack {
-    color: #f35815;
-    cursor: pointer;
-   */
-   /* Footer.module.css */
 
-/* Footer.module.css */
+/* Navbar */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  background-color: rgba(0, 0, 0, 0.8); /* Fond semi-transparent */
+  transition: background-color 0.3s ease; /* Transition douce */
+}
 
+.navbar.scrolling {
+  background-color: rgba(0, 0, 0, 0.8); /* Fond semi-transparent en scroll */
+}
 
+.navbar .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+}
 
+.navbar .logo {
+  color: white;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
 
+.navbar .logo img {
+  width: 200px; /* Ajuster la taille du logo */
+}
+
+.navbar .menu {
+  display: flex;
+  align-items: center;
+}
+
+.navbar .menu ul {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar .menu ul li {
+  margin-right: 1rem;
+}
+
+.navbar .menu ul li a {
+  color: white;
+  text-decoration: none;
+  padding: 0.5rem 1rem;
+  transition: color 0.3s ease;
+}
+
+.navbar .menu ul li a:hover {
+  color: #4b9cea; /* Couleur de survol */
+}
+
+/* Dropdown des services */
+.serviceDropdown {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: #f1f1f1; /* Couleur de fond gris clair */
+  padding: 8px;
+  border-radius: 4px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  display: none; /* Par défaut caché */
+}
+
+.serviceDropdown.active {
+  display: block; /* Affiche lorsqu'actif */
+}
+
+.serviceDropdownItem {
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+.serviceDropdownItem:hover {
+  background-color: #ddd; /* Couleur de fond légèrement plus sombre au survol */
+}
+
+/* Effets sur les icônes et les liens */
 .iconHover:hover {
-  color: #fff; /* Change the color to your preferred hover color */
-  transform: rotate(360deg); /* Rotate 360 degrees on hover */
+  color: #fff;
+  transform: rotate(360deg);
 }
 
 .linkHover:hover {
-  color: #fff; /* Change the color to your preferred hover color */
-  transform: translateY(-5px); /* Move up 5 pixels on hover */
+  color: #fff;
+  transform: translateY(-5px);
 }
-
-/* Add any other styles or animations for a creative effect */
-
-
-/* body {
-  color: rgb(var(--foreground-rgb));
-  background: linear-gradient(
-      to bottom,
-      transparent,
-      rgb(var(--background-end-rgb))
-    )
-    rgb(var(--background-start-rgb));
-} */
+#abc{
+  margin-top: 80px;
+}
+#fb{
+  margin-top: 90px;
+}
+#ig{
+  margin-top: 90px;
+}
+#tw{
+  margin-top: 90px;
+}
+#in{
+  margin-top: 90px;
+}
+#yt{
+  margin-top: 90px;
+}
+#form{
+  margin-top: 180px;
+}
+#ph{
+  margin-bottom: 22px;
+}
+#em{
+  margin-bottom: 22px;
+}
+#stage{
+  margin-bottom: 22px;
+}
+#email{
+  margin-bottom: 22px;
+}
+#addr{
+  margin-bottom: 46px;
+}

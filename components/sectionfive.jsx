@@ -12,7 +12,7 @@ const Sectiontfive = () => {
   return (
     <section className="bg-white flex flex-col items-center justify-center text-center p-8 md:p-12 lg:p-16">
       <div className="flex flex-col gap-8 md:gap-10 ">
-        <h1 className="text-zinc-900 lg:text-4xl md:text-3xl sm:text-2xl">What Can We Offer</h1>
+        <h1 className="text-zinc-900 lg:text-4xl md:text-3xl sm:text-2xl">What Can We </h1>
         <p className="font-bold">................</p>
         <div className="flex flex-wrap gap-8 md:gap-10 lg:gap-12">
           {[

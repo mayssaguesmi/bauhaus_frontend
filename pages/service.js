@@ -1,5 +1,5 @@
 // import Image from 'next/image'
- import SectiontwoService from '@/components/SectiontwoService';
+import SectiontwoService from '@/components/SectiontwoService';
 import Navbar from '../components/Navbar'
 // import { MantineProvider } from '@mantine/core';
 
@@ -23,7 +23,7 @@ import Sectionseven from '@/components/sectionseven';
  export default function Service() {
    return (
      <main className="flex min-h-screen flex-col  overflow-x-hidden">
-       <Navbar />
+       
         <HeroSectionService /> 
          <SectiontwoService></SectiontwoService>
        <SectionthreeService></SectionthreeService>
@@ -32,7 +32,7 @@ import Sectionseven from '@/components/sectionseven';
            <Sectiontfive></Sectiontfive> 
           <SectionsixService></SectionsixService>
            <Sectionseven></Sectionseven> 
-                 <Footer></Footer>         
+                        
       
 
 

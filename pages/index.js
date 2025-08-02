@@ -23,7 +23,7 @@ import Newsslider from '@/components/newsslider'
 export default function Home() {
   return (
     <main className="flex min-h-screen flex-col  overflow-x-hidden">
-      <Navbar />
+     <Navbar/>
        <HeroSection /> 
         <Sectiontwo/>
        <Sectionthree/>
@@ -34,7 +34,7 @@ export default function Home() {
          <Sectioneighthome/> 
            <Team/> 
           <Newsslider/>
-           <Footer/>    
+             
       
     </main>
   )
